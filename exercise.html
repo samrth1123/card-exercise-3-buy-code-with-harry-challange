@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Example</title>
+  <style>
+    body {
+      background-color: rgb(169, 162, 162);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .box {
+      height: 400px;
+      width: 300px;
+
+      border: 2px solid white;
+      text-align: center;
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    img {
+      height: 200px;
+      width: 90%;
+      border-radius: 15px;
+      object-fit: cover;
+    }
+
+    p {
+        position: relative;
+        top: 16px;
+    font-size: 16px;
+      color: #333;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #0078ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      background-color: #005bcc;
+      transform: scale(1.05);
+    }
+    .tag{
+        display: inline-block;
+        position: relative;
+        right: 100px;
+        background-color: rgb(74, 73, 73);
+        color: silver;
+    }
+    .tag1{
+        border: 2px solid black;
+        border-radius: 5%;
+    }
+        .tag2{
+        border: 2px solid black;
+        border-radius: 5%;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <img src="https://preview.redd.it/the-most-beautiful-sunset-i-have-ever-seen-was-in-fiji-v0-fvxw5gerrmxf1.jpeg?width=1080&crop=smart&auto=webp&s=fde01ad8781f1d086b1b7e84d12eea26a21aa44a" alt="Sunset Image">
+    <p class="tag tag1">nature</p> 
+    <p class="tag  tag2">sunget</p>
+    <p>A beautiful sunset view captured in Fiji 🌅</p>
+    <a href="https://www.reddit.com/r/EarthPorn/comments/16sa5pv/the_most_beautiful_sunset_i_have_ever_seen_was_in/" target="_blank">Read More</a>
+  </div>
+</body>
+</html>
